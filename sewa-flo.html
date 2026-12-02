@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Sewa Kendaraan - RentalKu</title>
+  <link rel="stylesheet" href="katalog.css">
+</head>
+<body>
+  <header><div class="logo">RentalKu</div></header>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="data-diri.html">Data Diri</a>
+    <a href="katalog.html">Katalog</a>
+    <a href="sewa-flo.html" class="active">Form Sewa</a>
+    <a href="syarat.html">Syarat</a>
+    <a href="pembayaran-david.html">Pembayaran</a>
+  </nav>
+
+  <main class="grid-container">
+    <section class="kartu">
+      <h2>2. Formulir Pilihan Kendaraan & Durasi</h2>
+      <form id="form-pesanan-2">
+        <fieldset>
+          <legend>Detail Sewa Unit</legend>
+          <div class="form-row">
+            <div class="grup-input">
+              <label for="pilih-kendaraan">Pilih Kendaraan:</label>
+              <select id="pilih-kendaraan" required>
+                <option value="">-- Pilih kendaraan --</option>
+                <option value="300000">Toyota Avanza (Rp 300.000/hari)</option>
+                <option value="250000">Honda Brio (Rp 250.000/hari)</option>
+                <option value="120000">Yamaha NMAX (Rp 120.000/hari)</option>
+                <option value="80000">Honda Beat (Rp 80.000/hari)</option>
+              </select>
+            </div>
+            <div class="grup-input">
+              <label for="lama-sewa">Lama Sewa (Hari):</label>
+              <input type="number" id="lama-sewa" min="1" value="1" required>
+            </div>
+          </div>
+
+          <div class="grup-input">
+            <label>Layanan Tambahan (Opsional):</label>
+            <label style="font-weight: normal;"><input type="checkbox" id="cek-helm"> Helm Tambahan (+Rp 20.000)</label>
+            <label style="font-weight: normal;"><input type="checkbox" id="cek-supir"> Jasa Supir (+Rp 150.000/hari)</label>
+          </div>
+
+          <button type="submit" class="btn-primary">Simpan & Lanjut ke Syarat &rarr;</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <script src="katalog.js"></script>
+</body>
+</html>
