@@ -130,9 +130,11 @@ select:focus {
   margin-bottom: 15px;
 }
 
-.btn-primary, .btn-secondary {
+.btn-primary {
   display: inline-block;
   padding: 12px 25px;
+  background: #3498db;
+  color: white;
   text-decoration: none;
   border: none;
   border-radius: 5px;
@@ -142,30 +144,11 @@ select:focus {
   transition: .3s;
 }
 
-.btn-primary {
-  background: #3498db;
-  color: white;
-}
-
 .btn-primary:hover {
   background: #2980b9;
 }
 
-.btn-secondary {
-  background: #95a5a6;
-  color: white;
-}
-
-.btn-secondary:hover {
-  background: #7f8c8d;
-}
-
-/* === STYLE HALAMAN HASIL INVOICE === */
-.sub-info {
-  color: #555;
-  margin-bottom: 20px;
-}
-
+/* === STYLE BUKTI PEMESANAN === */
 .box-hasil {
   background: #f8fafc;
   border: 1px solid #cbd5e1;
@@ -198,13 +181,6 @@ select:focus {
   border-radius: 6px;
   border: 1px solid #cbd5e1;
   display: block;
-}
-
-.aksi-hasil {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
 }
 
 @media (max-width: 600px) {
